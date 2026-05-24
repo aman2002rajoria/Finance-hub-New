@@ -1,0 +1,52 @@
+# Node
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Build files
+dist/
+build/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Environment variables
+.env
+.env.local
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+# Node
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Build files
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+

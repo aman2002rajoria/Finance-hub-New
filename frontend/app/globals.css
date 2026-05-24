@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:        #f7f8fb;
+  --bg-card:   #ffffff;
+  --fg:        #111827;
+  --fg-muted:  #6b7280;
+  --border:    #e5e7eb;
+}
+
+.dark {
+  --bg:        #0a0f1c;
+  --bg-card:   #111827;
+  --fg:        #f9fafb;
+  --fg-muted:  #9ca3af;
+  --border:    #1f2937;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.12); }
+
+/* Recharts axis text inherits */
+.recharts-wrapper text {
+  fill: var(--fg-muted);
+  font-size: 12px;
+}
+
+/* Subtle row hover for tables */
+table tr.row-hover:hover {
+  background: rgba(59, 130, 246, 0.05);
+}
